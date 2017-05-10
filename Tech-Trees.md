@@ -6,7 +6,7 @@
 * M16 Assault Rifle (1964)
 + Colt Commando (1965)
 * M16A1 Assault Rifle (1967) [Just upgrades M16 stats]
-* M16A2 Assault Rifle (1982) [New weapon]
+* M16A2 Assault Rifle (1982) [New equipment]
 + M4 Carbine
 - M4A1 Carbine
 * M16A4 Assault Rifle
@@ -37,7 +37,7 @@
 * WW2 Weapons (Already Researched [SKS?])
 * AK-47 (1949)
 * AKM (1959) [Upgrades AK-47 stats-change name if we can]
-* AK-74 (1974)
+* AK-74 (1974) [New equipment]
 + AKS-74U (1979)
 
 ### Support Weapons (Machine Guns, Mortars, Marksmen/Sniper rifles)
