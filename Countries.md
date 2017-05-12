@@ -102,6 +102,7 @@
 1. YUG: Yugoslavia
 1. SER: Serbia
 
+## Unlisted (Need Research)
 1. BHU: Bhutan
 1. MEN: Mengkukuo
 1. PER: Persia
@@ -110,7 +111,7 @@
 1. YUN: Yunnan
 1. TAN: Tannu Tuva
 1. OMA: Oman
-1. RAJ: British Raj
+1. RAJ: British Raj (Should be India)
 1. GXC: Guangxi
 1. PRC: ComChina
 1. SHX: Shanxi
