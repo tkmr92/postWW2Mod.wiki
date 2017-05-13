@@ -1,5 +1,5 @@
 # Countries in HOI IV
-## Sovereign States
+## Sovereign States (Playable)
 1. AFG: Afghanistan
 1. ALB: Albania
 1. ARG: Argentina
@@ -51,7 +51,7 @@
 1. ROM: Romania
 1. SAU: Saudi Arabia
 1. SAF: South Africa
-1. SOV: Soviet Union
+1. SOV: Russian SFSR
 1. SPR: Spain
 1. SWE: Sweden
 1. SWI: Switzerland
@@ -62,47 +62,49 @@
 1. URG: Uruguay
 1. VEN: Venezula
 1. YEM: Yeman
+1. YUG: Yugoslavia (SFR Yugoslavia)
+1. WGR: West Germany
+1. DDR: East Germany
 
-## Occupied States
+## Occupied States (Playable)
 1. AUS: Austria
 1. JAP: Japan
 
 
-## Unrecognized Sovereign States
+## Unrecognized Sovereign States (Playable)
 1. CRO: Croatia (NDH)
-1. HUN: Hungary
-1. INS: Indonesia
+1. HUN: Hungary (USSR)
+1. INS: Indonesia 
 1. LAO: Laos
 1. MAN: Manchukou
-1. PHI: Philippines
+1. PHI: Philippines (USA)
 1. SLO: Slovakia
 1. TIB: Tibet
-1. VIN: Vietnam
+1. VIN: Vietnam (France)
 
-## Non-Sovereign Territories
-1. COG: Congo
-1. PAL: Palestine
-1. ISR: Israel
+## Non-Sovereign Territories (Playable)
+1. COG: Congo (BEL)
+1. PAL: Palestine (UK)
+1. ISR: Israel (UK)
 1. JOR: Jordan
-1. MAL: Malaysia
-1. KEN: Kenya
+1. MAL: Malaysia ()
+1. KEN: Kenya (UK)
+1. LBA: Libya (Italy)
 
 
 
-### USSR
-1. AZR: Azerbaijan
-1. UKR: Ukraine
-1. GEO: Georgia
-1. KAZ: Kazakhstan 
-1. ARM: Armenia
-1. BLR: Belarus
-1. LIT: Lithuania
-1. EST: Estonia
-1. LAT: Latvia
-1. YUG: Yugoslavia
-1. SER: Serbia
+### USSR (Russian SFSR Puppets) (Playable)
+1. AZR: Azerbaijan (Transcaucasian SFSR)
+1. UKR: Ukraine (Ukrainian SFSR)
+1. GEO: Georgia (Transcaucasian SFSR)
+1. KAZ: Kazakhstan (Kazakh SSR)
+1. ARM: Armenia (Transcaucasian SFSR)
+1. BLR: Belarus (Byelorussian SSR)
+1. LIT: Lithuania (Lithuanian SSR)
+1. EST: Estonia (Estonian SSR)
+1. LAT: Latvia (Latvian SSR)
 
-## Unlisted (Need Research)
+## Unlisted/Inactive (Need Research)
 1. BHU: Bhutan
 1. MEN: Mengkukuo
 1. PER: Persia
@@ -116,15 +118,13 @@
 1. PRC: ComChina
 1. SHX: Shanxi
 1. XSM: Xibei San Ma
-1. LBA: Libya
-1. WGR: West Germany
-1. DDR: East Germany
 1. MNT: Montenegro
 1. ANG: Angola
 1. MZB: Mozambique
 1. ZIM: Zimbabwe
 1. PAK: Pakistan
 1. BOT: Botswana
+1. SER: Serbia
 
 # New Countries
 ## Sovereign States
