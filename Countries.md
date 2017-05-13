@@ -48,6 +48,7 @@
 1. PRU: Peru
 1. POL: Poland
 1. POR: Portugal
+1. PRC: ComChina
 1. ROM: Romania
 1. SAU: Saudi Arabia
 1. SAF: South Africa
@@ -63,8 +64,8 @@
 1. VEN: Venezula
 1. YEM: Yeman
 1. YUG: Yugoslavia (SFR Yugoslavia)
-1. WGR: West Germany
-1. DDR: East Germany
+1. WGR: West Germany (Not available at start)
+1. DDR: East Germany (Not available at start)
 
 ## Occupied States (Playable)
 1. AUS: Austria
@@ -90,8 +91,7 @@
 1. MAL: Malaysia ()
 1. KEN: Kenya (UK)
 1. LBA: Libya (Italy)
-
-
+1. PAK: Pakistan (UK)
 
 ### USSR (Russian SFSR Puppets) (Playable)
 1. AZR: Azerbaijan (Transcaucasian SFSR)
@@ -115,19 +115,17 @@
 1. OMA: Oman
 1. RAJ: British Raj (Should be India)
 1. GXC: Guangxi
-1. PRC: ComChina
 1. SHX: Shanxi
 1. XSM: Xibei San Ma
 1. MNT: Montenegro
 1. ANG: Angola
 1. MZB: Mozambique
 1. ZIM: Zimbabwe
-1. PAK: Pakistan
 1. BOT: Botswana
 1. SER: Serbia
 
 # New Countries
-## Sovereign States
+## Sovereign States (Playable)
 1. AND: Andorra
 1. DPR: North Korea
 1. IRA: Iran
@@ -136,11 +134,11 @@
 1. SAM: San Marino
 1. THA: Thailand
 
-## Occupied States
-1. AOG: Allied-occupied Germany
-1. SOZ: Soviet occupation zone
-1. SOA: Soviet Civil Administration (North Korea)
-1. USK: USA Military Government in Korea (South Korea)
+## Occupied States (Not Playable - Must play ) 
+1. AOG: Allied-occupied Germany (USA, France, UK) (Replaced by BRD in 1949)
+1. SOZ: Soviet occupation zone (Replaced by DDR in ...)
+1. SOA: Soviet Civil Administration (Replaced by DPRK in 1948)
+1. USK: USA Military Government in Korea (Replaced by ROK in 1948)
 
 ## Unrecognized Sovereign States
 1. BUR: Burma
